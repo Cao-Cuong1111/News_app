@@ -1,0 +1,173 @@
+/* Footer styles */
+.site-footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 0 0;
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+}
+
+.footer-top {
+  padding-bottom: 30px;
+}
+
+.footerContainer {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+  padding: 0 15px;
+}
+
+/* “Về chúng tôi” */
+.footer-column.about-column {
+  flex: 2; /* chiếm 2 phần */
+  min-width: 300px;
+  text-align: center;
+}
+
+/* “Liên hệ” */
+.footer-column.contact-column {
+  flex: 2; /* chiếm 2 phần */
+  min-width: 300px;
+  text-align: center;
+}
+
+/* “Liên kết” */
+.footer-column.links-column {
+  flex: 1; /* chiếm 1 phần */
+  min-width: 200px;
+  text-align: center;
+}
+
+.footer-title {
+  color: #f39c12;
+  font-size: 18px;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block; /* để after theo chữ */
+  padding-bottom: 10px;
+}
+
+.footer-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #f39c12;
+}
+
+.footer-description {
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #ecf0f1;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f39c12;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f39c12;
+}
+
+address p {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-bottom {
+  background-color: #1a252f;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Loading state */
+.footer-loading {
+  text-align: center;
+  padding: 20px;
+  color: #7f8c8d;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  border-top: 4px solid #3498db;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 10px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error state */
+.footer-error {
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .footerContainer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column {
+    padding: 10px 0;
+  }
+}
